@@ -16,6 +16,13 @@ Copyright infringement is crucial for the artist [11]. AI image generators are u
 ### Economic loss
 Several works of literature reveal that AI-generated art harms the artist economically [7], [16]. AI can produce huge amounts of images cheaply, so some companies use this technology to displace artists. Netflix uses AI to draw anime backgrounds to reduce labor costs [17]. Game-making companies replace video game illustrators with AI. They apply AI to create game characters [18]. Thereby, the number of artist positions and their wages are reduced. AI has a significant impact on the artist’s economy.
 
+# Insights
+The gained insights from literature reviews are as follows:
+1. The users cannot differentiate between AI-generated and human art, allowing AI-generators to create fake news.
+2. AI-generated art reinforces the stereotypes of certain groups, such as Black people.
+3. AI has a chilling effect on sharing artworks and restricts the creativity of artists.
+4. The credit for AI-generated art is unclear, and this infringes artists' copyright.
+5. AI-generated art harms the artists economically. Companies have started using AI to replace artist positions and reduce the artist’s wages.
 
 # Reference
 [1]	“Generative Adversarial Networks: An Overview | IEEE Journals & Magazine | IEEE Xplore.” https://ieeexplore.ieee.org/abstract/document/8253599/ (accessed Sep. 16, 2023).
