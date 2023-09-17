@@ -19,22 +19,39 @@ Several works of literature reveal that AI-generated art harms the artist econom
 
 # Reference
 [1]	“Generative Adversarial Networks: An Overview | IEEE Journals & Magazine | IEEE Xplore.” https://ieeexplore.ieee.org/abstract/document/8253599/ (accessed Sep. 16, 2023).
+
 [2]	J. Kietzmann, L. W. Lee, I. P. McCarthy, and T. C. Kietzmann, “Deepfakes: Trick or treat?,” Bus. Horiz., vol. 63, no. 2, pp. 135–146, Mar. 2020, doi: 10.1016/j.bushor.2019.11.006.
+
 [3]	E. Cetinic and J. She, “Understanding and Creating Art with AI: Review and Outlook,” ACM Trans. Multimed. Comput. Commun. Appl., vol. 18, no. 2, p. 66:1-66:22, Feb. 2022, doi: 10.1145/3475799.
+
 [4]	J.-W. Hong and N. M. Curran, “Artificial Intelligence, Artists, and Art: Attitudes Toward Artwork Produced by Humans vs. Artificial Intelligence,” ACM Trans. Multimed. Comput. Commun. Appl., vol. 15, no. 2s, p. 58:1-58:16, Jul. 2019, doi: 10.1145/3326337.
+
 [5]	Z. Lu et al., “Seeing is not always believing: Benchmarking Human and Model Perception of AI-Generated Images.” arXiv, Jun. 13, 2023. doi: 10.48550/arXiv.2304.13023.
+
 [6]	S. Nazar and M. R. Bustam, “Artificial Intelligence and New Level of Fake News,” IOP Conf. Ser. Mater. Sci. Eng., vol. 879, no. 1, p. 012006, Jul. 2020, doi: 10.1088/1757-899X/879/1/012006.
+
 [7]	H. H. Jiang et al., “AI Art and its Impact on Artists,” in Proceedings of the 2023 AAAI/ACM Conference on AI, Ethics, and Society, in AIES ’23. New York, NY, USA: Association for Computing Machinery, Aug. 2023, pp. 363–374. doi: 10.1145/3600211.3604681.
+
 [8]	R. Qadri, R. Shelby, C. L. Bennett, and E. Denton, “AI’s Regimes of Representation: A Community-centered Study of Text-to-Image Models in South Asia,” in Proceedings of the 2023 ACM Conference on Fairness, Accountability, and Transparency, in FAccT ’23. New York, NY, USA: Association for Computing Machinery, Jun. 2023, pp. 506–517. doi: 10.1145/3593013.3594016.
+
 [9]	M. Schlutt, “Feral File presents In/Visible: Where AI Meets Artistic Diversity, A Fascinating Encounter of Limitations and Storytelling,” KALTBLUT Magazine, Jun. 10, 2023. https://www.kaltblut-magazine.com/feral-file-presents-in-visible-where-ai-meets-artistic-diversity-a-fascinating-encounter-of-limitations-and-storytelling/ (accessed Sep. 17, 2023).
+
 [10]	“Why AI Models are not inspired like humans.,” KOrtiz Blog. https://www.kortizblog.com/blog/why-ai-models-are-not-inspired-like-humans (accessed Sep. 17, 2023).
+
 [11]	“Who Gets Credit for AI-Generated Art? - ScienceDirect.” https://www.sciencedirect.com/science/article/pii/S2589004220307070 (accessed Sep. 17, 2023).
+
 [12]	L. Whittaker, T. C. Kietzmann, J. Kietzmann, and A. Dabirian, “‘All Around Me Are Synthetic Faces’: The Mad World of AI-Generated Media,” IT Prof., vol. 22, no. 5, pp. 90–99, Sep. 2020, doi: 10.1109/MITP.2020.2985492.
+
 [13]	P. Samuelson, “Generative AI meets copyright,” Science, vol. 381, no. 6654, pp. 158–161, Jul. 2023, doi: 10.1126/science.adi0656.
+
 [14]	“Visual artists fight back against AI companies for repurposing their work,” NBC News, Aug. 31, 2023. https://www.nbcnews.com/tech/tech-news/visual-artists-fight-back-ai-companies-repurposing-work-rcna102760 (accessed Sep. 16, 2023).
+
 [15]	“Australian artists accuse popular AI imaging app of stealing content, call for stricter copyright laws | Artificial intelligence (AI) | The Guardian.” https://www.theguardian.com/australia-news/2022/dec/12/australian-artists-accuse-popular-ai-imaging-app-of-stealing-content-call-for-stricter-copyright-laws (accessed Sep. 16, 2023).
+
 [16]	F. Menczer, D. Crandall, Y.-Y. Ahn, and A. Kapadia, “Addressing the harms of AI-generated inauthentic content,” Nat. Mach. Intell., vol. 5, no. 7, Art. no. 7, Jul. 2023, doi: 10.1038/s42256-023-00690-w.
+
 [17]	S. Cole, “Netflix Made an Anime Using AI Due to a ‘Labor Shortage,’ and Fans Are Pissed,” Vice, Feb. 01, 2023. https://www.vice.com/en/article/bvmqkv/netflix-anime-dog-and-the-boy-ai-generated-art (accessed Sep. 16, 2023).
+
 [18]	“AI Is Already Putting Videogame Illustrators Out of Work in China,” Futurism. https://futurism.com/the-byte/ai-videogame-illustrators-work-china (accessed Sep. 16, 2023).
 
 
